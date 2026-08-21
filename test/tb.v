@@ -17,7 +17,7 @@ module tb;
         $dumpvars(0, tb);
     end
 
-    tt_um_vinayaka_pqc_fo user_project (
+    tt_um_mlkem_coefficient_integrity user_project (
 `ifdef GL_TEST
         .VPWR(VPWR),
         .VGND(VGND),
